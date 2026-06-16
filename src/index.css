@@ -1,0 +1,32 @@
+@import "https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;800&display=swap";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #e2e2e2ab;
+  font-family: 'Poppins', sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* When the html element has class "dark", change body background */
+html.dark body {
+  background-color: #00040f;
+}
+
+/* Custom scrolling marquee container height overrides */
+.rfm-marquee-container {
+  overflow: hidden;
+}
+
+/* Utility to ensure background clip text works across browsers */
+.bg-clip-text {
+  -webkit-background-clip: text;
+  background-clip: text;
+}
